@@ -1,1 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learnify — Online Learning Platform</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
 
+  <header class="site-header">
+    <div class="container flex-between">
+      <a href="#" class="logo">LearnIt</a>
+      <form class="search-box" role="search" aria-label="Header search">
+        <label for="nav-q" class="sr-only">Search courses</label>
+        <input type="search" id="nav-q" placeholder="Search courses, topics...">
+      </form>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#signup">Sign Up</a></li>
+        </ul>
+      </nav>
+      <div class="auth">
+        <a href="#signup" class="btn btn-outline">Login</a>
+        <a href="#signup" class="btn btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Unlock Your Potential with Online Learning</h1>
+        <p>Join thousands of learners and access top-rated courses from expert instructors. Learn anytime, anywhere.</p>
+        <form class="hero-form" role="search">
+          <label for="hero-q" class="sr-only">What do you want to learn?</label>
+          <input type="text" id="hero-q" placeholder="What do you want to learn?">
+          <button type="submit" class="btn btn-primary">Find Courses</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Section 1: Categories -->
+    <section id="categories" class="section container">
+      <h2 class="text-center">Popular Categories</h2>
+      <div class="grid-categories">
+        <article class="cat-card">💻<h3>Development</h3></article>
+        <article class="cat-card">🎨<h3>Design</h3></article>
+        <article class="cat-card">📊<h3>Business</h3></article>
+        <article class="cat-card">🗣️<h3>Languages</h3></article>
+        <article class="cat-card">📚<h3>Academics</h3></article>
+        <article class="cat-card">🎵<h3>Music</h3></article>
+        <article class="cat-card">🧘<h3>Lifestyle</h3></article>
+        <article class="cat-card">🧪<h3>Science</h3></article>
+      </div>
+    </section>
+
+    <!-- Section 2: Featured Courses + Visual Filters -->
+    <section id="courses" class="section container">
+      <div class="flex-between mb-1">
+        <h2>Featured Courses</h2>
+        <aside class="filters" aria-label="Course filters">
+          <label for="lvl">Level:</label>
+          <select id="lvl"><option>All</option><option>Beginner</option></select>
+          <label for="prc">Price:</label>
+          <select id="prc"><option>All</option><option>Free</option></select>
+          <label><input type="checkbox"> Certificate</label>
+        </aside>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500&q=80" alt="Web development workspace">
+          <div class="card-body"><h3>Modern Web Development Bootcamp</h3><p class="muted">★★★★★ (4.9) • $49.99</p></div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500&q=80" alt="Student holding design notebooks">
+          <div class="card-body"><h3>Graphic Design Masterclass</h3><p class="muted">★★★★★ (4.8) • $39.99</p></div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80" alt="Business analytics charts on screen">
+          <div class="card-body"><h3>Business Analytics Fundamentals</h3><p class="

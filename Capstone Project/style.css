@@ -1,0 +1,74 @@
+:root {
+  --blue: #3b66f5;
+  --blue-dark: #254ed4;
+  --bg: #f8fafc;
+  --white: #ffffff;
+  --text: #1e293b;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --font: 'Inter', sans-serif;
+  --radius: 0.75rem;
+  --trans: all 0.25s ease;
+}
+
+html { font-size: 16px; scroll-behavior: smooth; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font); background: var(--bg); color: var(--text); line-height: 1.5; }
+a { text-decoration: none; color: inherit; transition: var(--trans); }
+img { width: 100%; height: 11rem; object-fit: cover; display: block; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+.skip-link { position: absolute; top: -3rem; left: 1rem; background: var(--blue); color: #fff; padding: 0.5rem; z-index: 99; }
+.skip-link:focus { top: 0.5rem; }
+
+.container { width: 90%; max-width: 70rem; margin: 0 auto; }
+.section { padding: 3rem 0; }
+.bg-white { background: var(--white); }
+.text-center { text-align: center; margin-bottom: 1.5rem; }
+.mb-1 { margin-bottom: 1.25rem; }
+.muted { color: var(--muted); font-size: 0.9rem; }
+.flex-between { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+
+/* Buttons */
+.btn { padding: 0.5rem 1.2rem; border-radius: 2rem; font-weight: 600; font-size: 0.9rem; border: 1px solid var(--blue); cursor: pointer; display: inline-block; transition: var(--trans); }
+.btn-primary { background: var(--blue); color: #fff; }
+.btn-primary:hover { background: var(--blue-dark); transform: translateY(-2px); }
+.btn-outline { background: #fff; color: var(--blue); }
+.full-w { width: 100%; margin-top: 0.75rem; }
+
+/* Header */
+.site-header { background: var(--white); border-bottom: 1px solid var(--border); padding: 0.8rem 0; position: sticky; top: 0; z-index: 10; }
+.logo { font-size: 1.35rem; font-weight: 700; color: var(--blue); }
+.search-box input { padding: 0.4rem 1rem; border-radius: 2rem; border: 1px solid var(--border); background: var(--bg); }
+.nav-list { display: flex; list-style: none; gap: 1.25rem; font-size: 0.9rem; }
+.nav-list a:hover { color: var(--blue); }
+
+/* Hero + Keyframe */
+@keyframes fadeUp { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+.hero { background: linear-gradient(135deg, #7aa7f9, #b7d3fc); padding: 4rem 0; text-align: center; }
+.hero-inner { max-width: 40rem; animation: fadeUp 0.7s ease forwards; }
+.hero h1 { font-size: 2.2rem; margin-bottom: 0.75rem; }
+.hero p { margin-bottom: 1.5rem; }
+.hero-form { display: flex; gap: 0.5rem; justify-content: center; }
+.hero-form input { padding: 0.6rem 1.2rem; border-radius: 2rem; border: none; width: 60%; }
+
+/* Grids & Cards */
+.grid-categories { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
+.cat-card { background: var(--white); padding: 1.25rem 0.5rem; border-radius: var(--radius); text-align: center; border: 1px solid var(--border); font-size: 1.5rem; transition: var(--trans); }
+.cat-card h3 { font-size: 0.9rem; margin-top: 0.4rem; }
+.cat-card:hover { transform: translateY(-4px); border-color: var(--blue); }
+
+.filters { display: flex; gap: 0.75rem; align-items: center; font-size: 0.85rem; }
+.filters select { padding: 0.25rem 0.5rem; border-radius: 0.4rem; border: 1px solid var(--border); }
+
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.card { background: var(--white); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); transition: var(--trans); }
+.card:hover { transform: translateY(-4px); box-shadow: 0 8px 18px rgba(0,0,0,0.06); }
+.card-body, .pad { padding: 1.25rem; }
+.highlight { border: 2px solid var(--blue); }
+.price { font-size: 1.75rem; font-weight: 700; color: var(--blue); margin: 0.5rem 0; }
+
+/* Form & Footer */
+.form-wrap { max-width: 28rem; }
+.signup-form { background: var(--white); padding: 1.75rem; border-radius: var(--radius); border: 1px solid var(--border); display: flex; flex-direction: column; gap: 0.6rem; }
+.signup-form input { padding: 0.6rem; border: 1px solid var(--border); border: 1px;}
